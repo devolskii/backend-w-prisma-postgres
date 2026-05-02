@@ -1,7 +1,7 @@
 {
   "name": "backend-w-prisma-postgress",
   "version": "1.0.0",
-  "description": "node express prisma postgress",
+  "description": "node express prisma postgress restapi",
   "license": "ISC",
   "author": "devolskii",
   "type": "module",
